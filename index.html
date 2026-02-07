@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>🌤️ WeatherNow</h1>
+        <ul>
+            <li><a href="#weatherSection">Home</a></li>
+            <li><a href="#mapSection">Map</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section id="weatherSection" class="main">
+            <div class="firstDiv">
+                <input type="text" id="cityName" placeholder="Enter City Name">
+                <button id="searchBtn">Search</button>
+                <p>Or</p>
+                <button id="currLoc">Current Location</button>
+            </div>
+            <div class="secondDiv" id="secondDiv"></div>
+        </section>
+
+        <section id="mapSection">
+            <h2>📍 City Location</h2>
+            <div id="map"></div>
+        </section>
+    </div>
+
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAOVYRIgupAurZup5y1PRh8Ismb1A3lLao&libraries=places&callback=initMap" async defer></script>
+    <script src="index.js"></script>
+</body>
+</html>
